@@ -1,0 +1,21 @@
+name: fwa-bayes
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - pip
+  - numpy
+  - pandas
+  - pyarrow
+  - polars
+  - scipy
+  - scikit-learn
+  - pymc
+  - pytensor
+  - arviz
+  - matplotlib
+  - fastprogress
+  - pip:
+      - wget
+      - pyjanitor
+      - plotnine
